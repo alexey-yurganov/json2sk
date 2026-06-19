@@ -1,0 +1,61 @@
+{
+  "appName": "Task Manager",
+  "theme": {
+    "primaryColor": "#059669",
+    "fontFamily": "Inter, sans-serif"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Tasks",
+      "components": [
+        {
+          "type": "form",
+          "fields": [
+            {
+              "type": "text",
+              "name": "title",
+              "label": "Task title",
+              "placeholder": "Enter task title",
+              "required": true
+            },
+            {
+              "type": "textarea",
+              "name": "description",
+              "label": "Description",
+              "placeholder": "Enter description"
+            }
+          ],
+          "endpointOperationId": "createNote"
+        },
+        {
+          "type": "table",
+          "endpointOperationId": "getNotes",
+          "columns": [
+            { "field": "id", "header": "ID", "sortable": true },
+            { "field": "title", "header": "Title", "sortable": true },
+            { "field": "createdAt", "header": "Created" }
+          ],
+          "itemClickPage": "/notes/:id"
+        }
+      ]
+    },
+    {
+      "path": "/notes/:id",
+      "title": "Task Detail",
+      "components": [
+        {
+          "type": "detail",
+          "endpointOperationId": "getNoteById",
+          "paramField": "id",
+          "fields": [
+            { "field": "id", "label": "ID" },
+            { "field": "title", "label": "Title" },
+            { "field": "body", "label": "Body" },
+            { "field": "createdAt", "label": "Created", "type": "date" }
+          ]
+        }
+      ]
+    }
+  ]
+}

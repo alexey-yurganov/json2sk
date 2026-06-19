@@ -1,0 +1,30 @@
+@use '../../styles/variables' as *;
+
+.detail-container {
+  .detail-empty {
+    text-align: center;
+    padding: 2rem;
+    color: #6b7280;
+  }
+
+  .detail-list {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem 1rem;
+
+    .detail-item {
+      display: contents;
+
+      dt {
+        font-weight: 600;
+        font-size: 0.875rem;
+        color: #374151;
+      }
+
+      dd {
+        margin: 0;
+        font-size: 0.875rem;
+      }
+    }
+  }
+}

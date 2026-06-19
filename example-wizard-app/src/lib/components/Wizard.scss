@@ -1,0 +1,138 @@
+@use '../../styles/variables' as *;
+
+.wizard {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.step-indicator {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.step-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 1.5rem;
+  color: #1f2937;
+}
+
+.wizard-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.wizard-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.wizard-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.wizard-spacer {
+  flex: 1;
+}
+
+.btn-back,
+.btn-next,
+.btn-submit {
+  padding: 0.625rem 1.5rem;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-back {
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.btn-back:hover {
+  background: #e5e7eb;
+}
+
+.btn-next {
+  background: $primary-color;
+  color: white;
+}
+
+.btn-next:hover {
+  opacity: 0.9;
+}
+
+.btn-submit {
+  background: #059669;
+  color: white;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background: #047857;
+}
+
+.btn-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+// Summary modal content
+.summary {
+  .summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+
+    tr {
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    td {
+      padding: 0.75rem 0.5rem;
+      vertical-align: top;
+    }
+  }
+
+  .summary-key {
+    font-weight: 600;
+    color: #374151;
+    width: 30%;
+    text-transform: capitalize;
+  }
+
+  .summary-value {
+    color: #6b7280;
+  }
+
+  .btn-close-modal {
+    display: block;
+    width: 100%;
+    padding: 0.625rem;
+    background: $primary-color;
+    color: white;
+    border: none;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+}

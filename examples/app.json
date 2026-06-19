@@ -1,0 +1,30 @@
+{
+  "appName": "Semantic Notes App",
+  "theme": {
+    "primaryColor": "#6366f1",
+    "fontFamily": "Inter, sans-serif"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Notes",
+      "components": [
+        {
+          "type": "form",
+          "fields": [
+            {
+              "type": "textarea",
+              "name": "body",
+              "placeholder": "Type your note here..."
+            }
+          ],
+          "endpointOperationId": "createNote"
+        },
+        {
+          "type": "list",
+          "endpointOperationId": "getNotes"
+        }
+      ]
+    }
+  ]
+}

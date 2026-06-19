@@ -1,0 +1,19 @@
+@use 'variables' as *;
+
+html {
+  font-family: $font-family;
+}
+
+.page {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: $spacing-lg;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  margin: 0;
+}
