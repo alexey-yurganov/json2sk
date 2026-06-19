@@ -124,6 +124,9 @@ Each field supports: `name`, `label`, `placeholder`, `required`, and (for select
 
 A simple note-taking app with a form to create notes and a list to display them.
 
+<img width="581" height="804" alt="notes" src="https://github.com/user-attachments/assets/3099d2ea-1b0e-4d73-83c6-9d02ea0008a3" />
+
+
 **app.json:**
 
 ```json
@@ -248,6 +251,9 @@ make demo-api
 ---
 
 ### Wizard app (`examples/app-wizard.json` + `examples/openapi-wizard.yaml`)
+
+<img width="552" height="814" alt="wzrd" src="https://github.com/user-attachments/assets/982861a0-95be-46a5-90c5-68c8da881e2a" />
+
 
 A multi-step registration wizard with personal info, details, and contact steps.
 
